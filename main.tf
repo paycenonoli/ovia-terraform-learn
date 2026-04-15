@@ -102,12 +102,10 @@ output "aws_instance_ip" {
   value = aws_instance.myapp-server.public_ip
 }
 
-
 resource "aws_key_pair" "ssh-key" {
   key_name = "server-key"
   public_key = file(var.public_key_location)
 }
-
 
 resource "aws_instance" "myapp-server" {
   ami = data.aws_ami.latest-amazon-linux-image.id
