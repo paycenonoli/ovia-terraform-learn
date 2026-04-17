@@ -1,9 +1,8 @@
-# Local .terraform dircetory
-.terraform/*
+# Terraform
+.terraform/
+**/.terraform/
 
-# tf state files
 *.tfstate
 *.tfstate.*
-
-# tf variable files (may contain sensitive information)
-*.tfvars
+.terraform.lock.hcl
+terraform.tfvars
